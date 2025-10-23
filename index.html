@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        margin: 0;
+        min-height: 100vh;
+        font-family: Arial, Helvetica, sans-serif;
+        position: relative;
+    }
+    input{
+        background-color: rgb(205, 202, 202);
+        border: none;
+        width: 1500px;
+        border-radius: 10px;
+        font-size: 22px;
+    }
+    span{
+        margin-top: 13px;
+    }
+    .column img{
+        width: 50px;
+        height: 50px;
+    }
+    .column{
+        display: flex;
+        flex-direction: column;
+        gap: 35px;
+        margin-left: 70px;
+        margin-top: 0;
+    }
+    .right{
+        display: flex;
+        font-size: 25px;
+        color: black;
+        margin-left: 200px;
+        margin-top: 20px;
+        gap: 10px;
+       
+        
+    }
+    .photos{
+        display: grid;
+        place-content: center;
+        grid-template-columns: repeat(4,1fr);
+        grid-template-rows: repeat(5,1fr);
+    }  
+    .photo1 img{
+        border-radius: 7px;
+        width: 300px;
+        height: 150px;
+        position: absolute;
+        top: 80px;
+        left: 200px;
+    }
+    .photo1{
+        grid-column: 1/2;
+        grid-row: 1/2;
+    }
+    .photo2{
+        grid-column: 2/3;
+        grid-row: 1/2;
+    }
+    .photo2 img{
+        border-radius: 7px;
+        width: 300px;
+        height: 150px;
+        position: absolute;
+        top: 80px;
+        left: 520px;
+    }
+    .photo3 img{
+        border-radius: 7px;
+        width: 300px;
+        height: 650px;
+        position: absolute;
+        top: 80px;
+        left: 840px;
+    }
+    .photo4 img{
+        border-radius: 7px;
+        width: 300px;
+        height: 150px;
+        position: absolute;
+        top: 80px;
+        left: 1160px;
+    }
+    .photo5 img{
+        border-radius: 7px;
+        width: 300px;
+        height: 150px;
+        position: absolute;
+        top: 80px;
+        left: 1480px;
+    }
+    .photo6 img{
+        border-radius: 7px;
+        width: 300px;
+        height: 150px;
+        position: absolute;
+        top: 250px;
+        left: 200px;
+    }
+    .photo7 img{
+        border-radius: 7px;
+        width: 300px;
+        height: 150px;
+        position: absolute;
+        top: 250px;
+        left: 520px;
+    }
+    .photo8 img{
+        border-radius: 7px;
+        width: 300px;
+        height: 150px;
+        position: absolute;
+        top: 250px;
+        left: 1160px;
+    }
+    .photo9 img{
+        border-radius: 7px;
+        width: 300px;
+        height: 150px;
+        position: absolute;
+        top: 250px;
+        left: 1480px;
+    }
+
+</style>
+<body>
+    <header>
+        <div class="right">
+            <input type="text" placeholder="Wallpaper">
+            <span>X | All pins</span>
+            <img src="Screenshot 2025-10-22 at 20.29.38.png" alt="" style="width: 70px; height: 50px;">
+        </div>
+        <div class="column">
+            <img src="Screenshot 2025-10-22 at 20.29.44.png" alt="">
+            <img src="Screenshot 2025-10-22 at 20.28.55.png" alt="">
+            <img src="Screenshot 2025-10-22 at 20.29.23.png" alt="">
+            <img src="Screenshot 2025-10-22 at 20.29.20.png" alt="">
+            <img src="Screenshot 2025-10-22 at 20.29.13.png" alt="">
+        </div>
+    </header>
+
+    <div class="photos">
+        <div class="photo photo1">
+            <img src="/pinterest1.jpg" alt="">
+        </div>
+        <div class="photo photo2">
+            <img src="/pinterest2.jpg" alt="">
+        </div>
+        <div class="photo photo3">
+            <img src="Screenshot 2025-10-22 at 20.15.10.png" alt="">
+        </div>
+        <div class="photo photo4">
+            <img src="pinterest4.jpg" alt="">
+        </div>
+        <div class="photo photo5">
+            <img src="pinterest5.jpg" alt="">
+        </div>
+        <div class="photo photo6">
+            <img src="pinterestt6.jpg" alt="">
+        </div>
+        <div class="photo photo7">
+            <img src="pinterest7.jpg" alt="">
+        </div>
+        <div class="photo photo8">
+            <img src="Screenshot 2025-10-22 at 20.18.05.png" alt="">
+        </div>
+        <div class="photo photo9">
+            <img src="pinterest9.jpg" alt="">
+        </div>
+        <div class="photo photo10">
+            <img src="pinterest8.jpg" alt="">
+        </div>
+        <div class="photo photo11"></div>
+        <div class="photo photo12"></div>
+        <div class="photo photo13"></div>
+        <div class="photo photo14"></div>
+        <div class="photo photo15"></div>
+    </div>
+</body>
+</html>
